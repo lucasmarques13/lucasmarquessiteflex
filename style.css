@@ -1,0 +1,528 @@
+*{margin: 0;
+box-sizing: border-box;}
+
+body {display: flex;}
+
+header {
+    background-color: black;
+    width: 13%;
+    height: 100vh;
+    position: sticky;
+    top: 0;
+    padding: 30px;
+}
+
+main {
+    background-image: url(download.webp);
+    background-size: cover;
+    background-attachment: fixed;
+    width: 87%;
+}
+
+#welcome { display: flex;
+    height: 100vh;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    backdrop-filter: brightness(50%);
+}
+
+#fotos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    background-color: black;
+}
+
+.imagens {
+    width: 33%;
+    height: 300px;
+    border: solid 2px;
+    overflow: hidden;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    
+}
+
+#logo {
+    font-size: 20px;
+    color: azure;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-family: "Quicksand" , sans-serif;
+}
+
+.nav-link {
+    display: block;
+    padding: 4px 0;
+    color: azure;
+    text-transform: uppercase;
+    font-size: .8rem;
+    font-family: "Quicksand" , sans-serif;
+    text-decoration: unset;
+}
+
+.title {
+    font-family: "Oswald" , sans-serif;
+    font-size: 64px;
+    color: azure;
+    font-weight: unset;
+}
+
+.texto {
+    font-family: "Quicksand" , sans-serif;
+    color: azure;
+    font-size: 20px;
+    font-weight: 1;
+    padding: 0 20% 0 20%;
+}
+
+.btn {
+    padding: 15px 30px;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: .1em;
+    color: #fff;
+    background-color: #bb0c52;
+    border-color: #af0b4d;
+    cursor: pointer;
+    outline: none;
+    -webkit-box-shadow: none !important;
+    box-shadow: none !important;
+    text-decoration: none;
+    border-radius: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+#fotos img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.imagens:hover {
+    filter: brightness(50%);
+    transition: 0.5s;
+    
+}
+
+.btn:hover {
+    filter: brightness(80%);
+    transition: 0.6s;
+}
+
+.biografia {
+    background-color: black;
+    height: 731.17px;
+    padding: 112px 0px;
+}
+
+.testimonial {
+    color: #fff;
+    text-align: center;
+    font-family: "Oswald" , arial , sans-serif;
+    margin:0px 0px 64px;
+    font-size: 4rem;
+    display: block;
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+.img2 img {
+    border-radius: 100px;
+    
+}
+
+.img2 {
+    text-align: center;
+}
+
+.nome {
+    color: #fff;
+    text-align: center;
+    font-family: "Quicksand" , sans-serif;
+    font-weight: bold;
+    margin: 0px 0px 16px;
+}
+
+.textin {
+    color: gray;
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
+    margin-top: 0;
+    margin-bottom: 1rem;
+    line-height: 1.7;
+    font-weight: 400;
+    font-size: 1rem;
+    text-align: center !important;
+    padding: 0 30% 0 30%;
+    font-family: "Quicksand" , sans-serif;
+}
+
+#vasco {
+    background-color: #1a1a1a;
+    height: 1372.97px;
+    padding: 7em 26em;
+}
+
+.bio {
+    color: #fff;
+    font-family: "Oswald" , arial , sans-serif;
+    font-size: 60px;
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+.sub{
+    color: #fff;
+    font-family: "Oswald", arial, sans-serif;
+    font-weight: 400;
+}
+
+.txt {
+    color: gray;
+    margin-top: 0;
+    margin-bottom: 1rem;
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
+    font-family: "Quicksand" , sans-serif;
+    text-align: left;
+    padding: 0em 0em 0em 0em;
+    line-height: 1.5;
+    font-size: 17px;
+}
+
+#vermei {
+    color: #bb0c52;
+    font-family: "Quicksand" , sans-serif;
+
+}
+
+.check {
+    height: 17px;
+    padding: 0 10px;
+    fill: rgb(90, 214, 90);
+}
+
+.txt2 {
+    color: gray;
+    margin-top: 0;
+    margin-bottom: 1rem;
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
+    font-family: "Quicksand" , sans-serif;
+    text-align: left;
+    padding: 0em 0em 0em 0em;
+    line-height: 1.5;
+    font-size: 16px;
+}
+
+.deladin {
+    padding: 160px;
+}
+
+.deladin2 {
+    padding: 150px;
+}
+
+.deladin3 {
+    padding: 198px;
+}
+
+#blog {
+background-color: black;
+height: 1240.8px;
+padding: 7em 26em;
+
+}
+
+.imgss {
+color: #fff;
+
+}
+
+#txt{
+    font-family: "Oswald" , Arial , sans-serif;
+    font-size: 30px;
+    position: absolute;
+}
+
+#txt4 {
+    padding-top: 55px;
+    color: gray;
+    font-family: "Quicksand" , sans-serif;
+    font-size: 15px;
+    position:absolute;
+    padding-left: 30px;
+}
+
+#txt5 {
+    color: rgb(158, 158, 158);
+    font-family: "Quicksand" , sans-serif;
+    font-size: 15px;
+    position:absolute;
+    padding-top: 100px;
+    padding-left: 30px;
+    
+}
+#txt1 {
+    font-family: "Oswald" , Arial , sans-serif;
+    font-size: 30px;
+    position: absolute;
+    padding-left: 30px;
+}
+
+.linha-para-nome{
+    display: flex;
+}
+
+
+form input{
+    color: white;
+}
+
+form textarea{
+    color: white;
+    font-family: "Quicksand", sans-serif;
+}
+
+.nome-1 input{
+    background: transparent;
+    width: 350px;
+    border: none;
+    border-bottom: solid 2px gray;
+}
+
+.email{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.email input{
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid gray;
+    width: 710px;
+}
+
+.subject{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.subject input{
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid gray;
+    width: 710px;
+}
+
+.mensagem{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.mensagem textarea{
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid gray;
+    width: 720px;
+    margin-bottom: 30px;
+}
+
+.blog{
+    background-color: black;
+    padding: 125px;
+    text-align: left;
+}
+
+.contain-blog{
+    width: 100%;
+    margin-left: 122px;
+}
+
+.contain-blog h2{
+    font-size: 64px;
+    font-family: "Oswald", sans-serif;
+    color: white;
+    font-weight: 400;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.temas-blog{
+    display: flex;
+}
+
+.temas-blog img{
+    width: 250px;
+    margin-top: 40px;
+}
+
+.temas-blog div{
+    margin-top: 40px;
+    margin-left: 50px;
+    color: white;
+}
+
+.temas-blog h2{
+    line-height: 1.2;
+    font-size: 24px;
+    text-transform: none;
+    cursor: pointer;
+    font-family: "Oswald", sans-serif;
+}
+
+.ordenador-pg{
+    background-color: black;
+}
+
+.numero-pg{
+    margin-left: 40%;
+    text-align: center;
+    font-size: 16px;
+    font-family: "Quicksand", sans-serif;
+    color: gray;
+    height: 200px;
+}
+
+#numero{
+    display: flex;
+    text-align: center;
+}
+
+#numero span{
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#numero a{
+    width: 40px;
+    height: 40px;
+    color: #df0e62;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact-tema {
+    background-color: #df0e62;
+    width: 100px;
+    height: 4px;
+    position: absolute;
+}
+
+.contact {
+    background-color: #1a1a1a;
+    padding: 125px;
+}
+
+.container-contact {
+    width: 100%;
+    height: 100vh;
+    background-color: #1a1a1a;
+    padding: 7% 0 0 20%;
+}
+
+.container-contact h2{
+    text-transform: uppercase;
+    color: white;
+    font-size: 64px;
+    font-family: "Oswald", sans-serif;
+    font-weight: 400;
+}
+
+.formulario{
+    width: 100%;
+    height: 110vh;
+    background-color: #1a1a1a;
+    padding: 7% 0 0 20%;
+    text-align: left;
+}
+
+.formulario h2{
+    color: white;
+    font-size: 64px;
+    padding-bottom: 32px;
+    font-family: "Oswald", sans-serif;
+    text-transform: uppercase;
+    font-weight: 400 ;
+    text-align: left;
+}
+
+.linha-para-nome{
+    display: flex;
+}
+
+.nome-1{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.nome-1:last-child{
+    margin-left: 10px;
+}
+
+form label{
+    color: white;
+    margin-bottom: 30px;
+    font-family: "Quicksand", sans-serif;
+    font-size: 16px;
+}
+
+
+
+
+.nome-1 input{
+    background: transparent;
+    width: 350px;
+    border: none;
+    border-bottom: solid 2px gray;
+}
+
+.email{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+ 
+
+
+#botao{
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: bold;
+    font-family: "Quicksand", sans-serif;
+    text-transform: uppercase;
+    letter-spacing: .16px;
+    background-color: #df0e62;
+    border: none;
+    transition: 0.3s;
+}
